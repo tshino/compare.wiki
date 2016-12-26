@@ -1,11 +1,11 @@
-### Compareの動作を確認した主なブラウザ
+### Compare.htmlの動作を確認した主なブラウザ
 
 - Windows .. Chrome, Firefox, Edge, IE
 - Android .. Chrome, Firefox
 - iOS .. Safari
 
 他の環境でもだいたい動くと思います。
-もしうまく動かないとか、使いづらいということがあったらIssueなどでお知らせ下さい。
+もしうまく動かないとか、使いづらいということがあったらIssueなどで教えて頂けると嬉しいです。
 
 ### 計画とか
 
